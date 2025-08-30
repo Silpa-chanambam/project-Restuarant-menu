@@ -1,0 +1,50 @@
+body {
+   background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaenz612qGVmH4EMZUwYL0LVO7uLOb3Vn9UQ&s");
+   background-size: cover;
+   background-repeat: no-repeat;
+}
+h3,h1{
+   text-align: center;
+}
+.food {
+   margin-left: 8%;
+   margin-right: 7%;
+}
+.food h3 {
+   font-size: 30px;
+   line-height: 20px;
+}
+.food span {
+   color: darkblue;
+}
+.acha {
+   margin-left: 20%;
+}
+.tomba {
+   margin-left: 50rem;
+}
+.sana {
+   margin-left: 20%;
+   /* color: whitesmoke; */
+}
+.chouba{
+   margin-left: 50rem;
+}
+.thoiba {
+   margin-left: 20%;
+}
+.thoi{
+   text-align: center;
+   text-decoration: double;
+}
+ .cart {
+padding: 7px 14px;
+background: darkblue;
+color: bisque;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+}
+.footer {
+   margin-left: 65%;
+}
